@@ -1,0 +1,11 @@
+{
+  "character": "characters/earthshaker.png",
+  "scale": 0.86,
+  "x": 232,
+  "tint": "blue",
+  "text": ["8 MIN", "BLINK"],
+  "portrait": "icons/heroes/earthshaker.png",
+  "portrait_focus": 0.45,
+  "items": ["icons/items/blink.png"],
+  "output": "output/earthshaker.png"
+}

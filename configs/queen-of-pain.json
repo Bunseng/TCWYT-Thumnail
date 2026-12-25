@@ -1,0 +1,15 @@
+{
+    "character": "characters/queen-of-pain.png",
+    "scale": 0.94,
+    "x": 60,
+    "tint": "green",
+    "text": [
+        "BROKEN",
+        "ITEM"
+    ],
+    "portrait": "icons/heroes/queenofpain.png",
+    "items": [
+        "icons/items/bloodstone.png"
+    ],
+    "output": "output/queen-of-pain.png"
+}

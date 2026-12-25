@@ -1,0 +1,15 @@
+{
+    "character": "characters/phantom-assassin.png",
+    "scale": 0.88,
+    "x": 160,
+    "tint": "red",
+    "text": [
+        "FIRST",
+        "ITEM"
+    ],
+    "portrait": "icons/heroes/phantom_assassin.png",
+    "items": [
+        "icons/items/desolator.png"
+    ],
+    "output": "output/phantom-assassin.png"
+}

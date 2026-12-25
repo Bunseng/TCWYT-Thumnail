@@ -1,0 +1,11 @@
+{
+  "character": "characters/silencer.png",
+  "scale": 0.84,
+  "x": 245,
+  "tint": "green",
+  "text": ["SILENT", "DIVINE"],
+  "portrait": "icons/heroes/silencer.png",
+  "portrait_focus": 0.6,
+  "items": ["icons/items/rapier.png"],
+  "output": "output/silencer.png"
+}

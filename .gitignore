@@ -1,0 +1,5 @@
+.DS_Store
+__pycache__/
+# Private or not ours to publish: stays on this Mac
+LOCAL.md
+references/

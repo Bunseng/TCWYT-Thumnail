@@ -1,0 +1,17 @@
+{
+    "character": "characters/bristleback.png",
+    "scale": 0.83,
+    "x": 215,
+    "tint": "purple",
+    "text": [
+        "WAIT",
+        "WRONG",
+        "ITEM?"
+    ],
+    "portrait": "icons/heroes/bristleback.png",
+    "portrait_focus": 0.3,
+    "items": [
+        "icons/items/swift_blink.png"
+    ],
+    "output": "output/bristleback.png"
+}

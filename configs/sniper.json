@@ -1,0 +1,9 @@
+{
+  "character": "characters/sniper.png",
+  "scale": 0.76,
+  "x": 312,
+  "tint": "orange",
+  "text": ["TRIPLE", "DIVINE"],
+  "items": ["icons/items/rapier.png", "icons/items/rapier.png", "icons/items/rapier.png", "icons/items/caduceus.png"],
+  "output": "output/sniper.png"
+}

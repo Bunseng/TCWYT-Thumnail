@@ -1,0 +1,9 @@
+{
+  "character": "characters/drow-ranger.png",
+  "scale": 0.86,
+  "x": 205,
+  "tint": "green",
+  "text": ["BROKEN", "BUILD"],
+  "items": ["icons/items/butterfly.png", "icons/items/greater_crit.png"],
+  "output": "output/drow-ranger.png"
+}

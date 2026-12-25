@@ -1,0 +1,11 @@
+{
+  "character": "characters/axe.png",
+  "scale": 0.85,
+  "x": 105,
+  "tint": "blue",
+  "text": ["WHO", "NEEDS", "BLINK?"],
+  "portrait": "icons/heroes/axe.png",
+  "portrait_focus": 0.6,
+  "items": ["icons/items/berserkers_sabatons.png"],
+  "output": "output/axe.png"
+}
